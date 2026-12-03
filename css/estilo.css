@@ -29,3 +29,13 @@ h1{
     color: white;
 
 }
+.contenedor{
+    width: 80%;
+    height: 100vh;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: rgb(255,255,255);
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px rgba( 0,0,0,0,0.25);
+}
